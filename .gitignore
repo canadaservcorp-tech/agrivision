@@ -1,3 +1,13 @@
 /.gradle/
 local.properties
 /.idea/
+
+# Hygiene & secrets (GITHUB-RULES.md)
+.env
+.env.*
+!.env.example
+node_modules/
+__pycache__/
+*.pyc
+*.log
+.DS_Store
